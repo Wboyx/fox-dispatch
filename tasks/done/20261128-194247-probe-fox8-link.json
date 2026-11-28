@@ -1,0 +1,12 @@
+{
+  "id": "20261128-194247-probe-fox8-link",
+  "started_at": "2026-11-28 19:42:57 UTC",
+  "runner": "github-actions",
+  "status": "success",
+  "log": "https://huggingface.co/                              code=200              0.05s\nhttps://api.github.com/                              code=200              0.06s\nhttps://www.google.com/                              code=200              0.08s",
+  "artifacts": [],
+  "type": "probe",
+  "title": "تست حلقه از فاکسی ۸",
+  "finished_at": "2026-11-28 19:42:57 UTC",
+  "duration_sec": 0.2
+}
