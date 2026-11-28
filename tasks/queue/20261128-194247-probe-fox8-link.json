@@ -1,0 +1,17 @@
+{
+  "id": "20261128-194247-probe-fox8-link",
+  "type": "probe",
+  "title": "تست حلقه از فاکسی ۸",
+  "created_by": "local",
+  "created_at": "2026-11-28 19:42:47 UTC",
+  "priority": "normal",
+  "inputs": {
+    "urls": [
+      "https://huggingface.co/",
+      "https://api.github.com/",
+      "https://www.google.com/"
+    ]
+  },
+  "expect": "هر سه نشانی پاسخ بدهند",
+  "timeout_sec": 300
+}
