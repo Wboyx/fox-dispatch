@@ -1,0 +1,12 @@
+{
+  "id": "20261128-194418-probe-fox8-round2",
+  "started_at": "2026-11-28 19:44:29 UTC",
+  "runner": "github-actions",
+  "status": "success",
+  "log": "https://pixabay.com/                                 code=403              0.04s\nhttps://storage.googleapis.com/                      code=400              0.05s\nhttps://raw.githubusercontent.com/                   code=200              0.03s",
+  "artifacts": [],
+  "type": "probe",
+  "title": "دور دوم تست حلقه",
+  "finished_at": "2026-11-28 19:44:29 UTC",
+  "duration_sec": 0.1
+}
